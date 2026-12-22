@@ -47,7 +47,6 @@ namespace Assets.Mods.IsItGrown.Scripts
             _automator = this.GetComponent<Automator>();
             _treesGrownSensorSpec = this.GetComponent<TreesGrownSensorSpec>();
             _blockObject = this.GetComponent<BlockObject>();
-            this.DisableComponent();
         }
         public void Sample()
         {
