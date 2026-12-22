@@ -95,15 +95,6 @@
     "IsEditable": true
   },
   "TreesGrownSensorSpec": {},
-  "BuildingDetailTextureSpec": {
-    "Texture": "Buildings/Automation/TreesGrownSensor/TreesGrownDetail",
-    "Color": {
-      "r": 0.329411775,
-      "g": 0.329411775,
-      "b": 0.329411775,
-      "a": 0.0
-    }
-  },
   "DefaultIlluminatorColorSpec": {
     "ColorId": "Automator"
   },

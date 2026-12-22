@@ -1,6 +1,5 @@
 using Bindito.Core;
 using Timberborn.Automation;
-using Timberborn.BottomBarSystem;
 using Timberborn.EntityPanelSystem;
 using Timberborn.TemplateInstantiation;
 
@@ -16,6 +15,7 @@ namespace Assets.Mods.TreesGrownSensor.Scripts
             Bind<ForesterSpotsInRange>().AsSingleton();
             Bind<ModLog>().AsSingleton();
             Bind<TreesGrownSensor>().AsTransient();
+            Bind<TreesGrownSensorDetailTexture>().AsTransient();
 
             MultiBind<TemplateModule>().ToProvider(ProvideTemplateModule).AsSingleton();
             // in Configure():
@@ -47,6 +47,8 @@ namespace Assets.Mods.TreesGrownSensor.Scripts
             builder.AddDecorator<TreesGrownSensorSpec, TreesGrownSensor>();
             // Adds the illuminator components that the game's automation panel needs (state icon color)
             builder.AddDecorator<TreesGrownSensor, AutomatorIlluminator>();
+            // Tree picture on the model, loaded from the Data folder (no asset bundle needed)
+            builder.AddDecorator<TreesGrownSensor, TreesGrownSensorDetailTexture>();
             return builder.Build();
         }
 
