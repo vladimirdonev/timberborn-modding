@@ -5,6 +5,7 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /UserSettings/
+/Claude outputs/
 
 /Assets/AssetStoreTools*
 /Assets/Plugins*

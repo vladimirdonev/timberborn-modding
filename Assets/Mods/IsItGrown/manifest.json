@@ -1,0 +1,9 @@
+{
+  "Name": "IsItGrown",
+  "Version": "1.0.0.0",
+  "Id": "Timberborn.IsItGrown",
+  "MinimumGameVersion": "1.1.2.9",
+  "Description": "This is a mod adding a new automation building that checks if the treess and plants are ready for chopping or harvesting",
+  "RequiredMods": [
+  ]
+}
