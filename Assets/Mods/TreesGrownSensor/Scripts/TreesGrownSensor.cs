@@ -9,7 +9,7 @@ using Timberborn.EntitySystem;
 using Timberborn.Persistence;
 using Timberborn.WorldPersistence;
 
-namespace Assets.Mods.IsItGrown.Scripts
+namespace Assets.Mods.TreesGrownSensor.Scripts
 {
     // Watches one lumberjack flag or forester (chosen by its EntityId).
     // Signal ON = that building has work:

@@ -4,10 +4,10 @@ using Timberborn.BottomBarSystem;
 using Timberborn.EntityPanelSystem;
 using Timberborn.TemplateInstantiation;
 
-namespace Assets.Mods.IsItGrown.Scripts
+namespace Assets.Mods.TreesGrownSensor.Scripts
 {
     [Context("Game")]
-    public class IsItReadyConfigurator : Configurator
+    public class TreesGrownSensorConfigurator : Configurator
     {
 
         protected override void Configure()

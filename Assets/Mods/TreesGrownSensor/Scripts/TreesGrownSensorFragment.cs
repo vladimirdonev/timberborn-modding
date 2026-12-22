@@ -10,7 +10,7 @@ using Timberborn.EntityPanelSystem;
 using Timberborn.EntitySystem;
 using UnityEngine.UIElements;
 
-namespace Assets.Mods.IsItGrown.Scripts
+namespace Assets.Mods.TreesGrownSensor.Scripts
 {
     // Panel section of the Trees Grown Sensor: a dropdown to choose the watched flag, plus its tree counts.
     internal class TreesGrownSensorFragment : IEntityPanelFragment

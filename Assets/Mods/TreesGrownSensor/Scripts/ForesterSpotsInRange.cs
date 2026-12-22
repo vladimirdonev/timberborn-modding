@@ -4,7 +4,7 @@ using Timberborn.Forestry;
 using Timberborn.NaturalResources;
 using Timberborn.Planting;
 
-namespace Assets.Mods.IsItGrown.Scripts
+namespace Assets.Mods.TreesGrownSensor.Scripts
 {
     // Walks every tile in the forester's range (like the game's PlanterBuildingStatusUpdater)
     // and counts the spots marked for planting that still need work.

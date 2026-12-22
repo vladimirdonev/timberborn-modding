@@ -5,7 +5,7 @@ using Timberborn.Cutting;
 using Timberborn.Forestry;
 using Timberborn.Growing;
 
-namespace Assets.Mods.IsItGrown.Scripts
+namespace Assets.Mods.TreesGrownSensor.Scripts
 {
   // Walks every tile in the flag's range (like LumberjackFlagStatusDeactivator)
   // and counts the trees on them.

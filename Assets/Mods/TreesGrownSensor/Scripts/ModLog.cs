@@ -1,12 +1,12 @@
 ﻿using Timberborn.QuickNotificationSystem;
 
-namespace Assets.Mods.IsItGrown.Scripts
+namespace Assets.Mods.TreesGrownSensor.Scripts
 {
   // Shows debug messages in game with QuickNotificationService
   // and also writes them to Player.log.
   internal class ModLog {
 
-    private const string Prefix = "[IsItReady] ";
+    private const string Prefix = "[TreesGrownSensor] ";
     private readonly QuickNotificationService _quickNotificationService;
 
     public ModLog(QuickNotificationService quickNotificationService) {
