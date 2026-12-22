@@ -12,14 +12,12 @@ namespace Assets.Mods.IsItGrown.Scripts
 
         protected override void Configure()
         {
-            Bind<GrownTreesToolButton>().AsSingleton();
-            Bind<GrownTreesTool>().AsSingleton();
             Bind<GrownTreesInRange>().AsSingleton();
+            Bind<ForesterSpotsInRange>().AsSingleton();
             Bind<ModLog>().AsSingleton();
             Bind<TreesGrownSensor>().AsTransient();
 
             MultiBind<TemplateModule>().ToProvider(ProvideTemplateModule).AsSingleton();
-            MultiBind<BottomBarModule>().ToProvider<BottomBarModuleProvider>().AsSingleton();
             // in Configure():
             Bind<TreesGrownSensorFragment>().AsSingleton();
             MultiBind<EntityPanelModule>().ToProvider<EntityPanelModuleProvider>().AsSingleton();
@@ -50,26 +48,6 @@ namespace Assets.Mods.IsItGrown.Scripts
             // Adds the illuminator components that the game's automation panel needs (state icon color)
             builder.AddDecorator<TreesGrownSensor, AutomatorIlluminator>();
             return builder.Build();
-        }
-
-        private class BottomBarModuleProvider : IProvider<BottomBarModule>
-        {
-
-            private readonly GrownTreesToolButton _toolButton;
-
-            public BottomBarModuleProvider(GrownTreesToolButton toolButton)
-            {
-                _toolButton = toolButton;
-            }
-
-            public BottomBarModule Get()
-            {
-                var builder = new BottomBarModule.Builder();
-                // Right section is built after the building tabs, so the Automation tab exists by then
-                builder.AddRightSectionElement(_toolButton);
-                return builder.Build();
-            }
-
         }
 
     }

@@ -1,0 +1,10 @@
+{
+  "NamedEntitySpec": {
+    "IsEditable": true
+  },
+  "NumberedEntityNamerSpec": {
+    "FormatLocKey": "",
+    "NumberingGroup": "",
+    "IsPersistent": false
+  }
+}

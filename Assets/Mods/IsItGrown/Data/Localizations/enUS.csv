@@ -1,3 +1,3 @@
 ID,Text,Comment
-Building.TreesGrownSensor.Description,Checks if the trees in the area of thee lumberjack flag are grown are grown,
+Building.TreesGrownSensor.Description,"Sends a signal when the chosen lumberjack flag has grown trees to cut, or the chosen forester has empty spots to plant.",
 Building.TreesGrownSensor.DisplayName,Trees Grown Sensor,

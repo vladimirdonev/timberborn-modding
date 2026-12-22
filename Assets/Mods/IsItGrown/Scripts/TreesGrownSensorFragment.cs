@@ -101,12 +101,10 @@ namespace Assets.Mods.IsItGrown.Scripts
 
                 if (_sensor.GetFlag() == null)
                 {
-                    _label.text = "No lumberjack flag found";
+                    _label.text = "No lumberjack flag or forester found";
                     return;
                 }
-                var result = _sensor.LastResult;
-                _label.text = $"Ready to cut: {result.GrownTreesMarkedForCutting} (grown {result.GrownTrees} of {result.Trees})\n"
-                              + $"Signal: {(_sensor.IsOn ? "ON" : "OFF")}";
+                _label.text = _sensor.DescribeState();
             });
         }
 
@@ -153,7 +151,7 @@ namespace Assets.Mods.IsItGrown.Scripts
                     return name;
                 }
                 var displayName = flag.GetComponent<LabeledEntity>()?.DisplayName;
-                return string.IsNullOrEmpty(displayName) ? "Lumberjack Flag" : displayName;
+                return string.IsNullOrEmpty(displayName) ? "Building" : displayName;
             }
 
             public void Clear()
