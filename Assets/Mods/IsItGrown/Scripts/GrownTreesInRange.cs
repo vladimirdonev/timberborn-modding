@@ -1,6 +1,7 @@
 ﻿using Timberborn.BaseComponentSystem;
 using Timberborn.BlockSystem;
 using Timberborn.BuildingsNavigation;
+using Timberborn.Cutting;
 using Timberborn.Forestry;
 using Timberborn.Growing;
 
@@ -35,10 +36,19 @@ namespace Assets.Mods.IsItGrown.Scripts
         if (tree == null) {
           continue;
         }
-        result.Trees++;
 
         var growable = tree.GetComponent<Growable>();
-        if (growable == null || !growable.IsGrown) {
+        var isGrown = growable != null && growable.IsGrown;
+        // A cut tree stays on the map as a stump: still "grown", but with no wood left.
+        // The game checks the same thing (Yielder.IsYielding) before sending a lumberjack.
+        var yielder = tree.GetComponent<Cuttable>()?.Yielder;
+        var hasWood = yielder != null && yielder.IsYielding;
+        if (isGrown && !hasWood) {
+          continue;
+        }
+        result.Trees++;
+
+        if (!isGrown) {
           continue;
         }
         result.GrownTrees++;
